@@ -175,4 +175,4 @@ Released under the [MIT License](LICENSE).
 ## 🙏 Acknowledgements
 
 Built for the **MLH Hacktoberfest 2026 DigitalOcean "Best Open-Source AI Project"** prize challenge. Powered by [Ollama](https://ollama.com), [Qwen2.5](https://huggingface.co/Qwen) and [Streamlit](https://streamlit.io).
-# Label-Lens
+
